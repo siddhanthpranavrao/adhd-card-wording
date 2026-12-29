@@ -1,0 +1,12 @@
+{
+  "id": "adhd-card-wording",
+  "name": "ADHD-friendly card wording",
+  "description": "Short, plain card wording for the captain. Words only; the app's card design stays.",
+  "author": "You",
+  "version": "1.2.0",
+  "firstmate": "guide.md",
+  "firstmateWhen": "before it writes any card, note or status card for the captain.",
+  "crew": {
+    "file": "crew.md"
+  }
+}
